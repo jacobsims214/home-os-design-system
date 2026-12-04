@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Person · detail layout</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./homeos.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600&amp;family=Inter:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@500&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div class="ho" data-theme="{{theme}}" style="min-height:100%">
+<div class="ho-shell"><div class="ho-shell__nav"><dc-import name="Sidebar" active="people" theme="{{theme}}" hint-size="236px,900px"></dc-import></div><main class="ho-shell__main"><div class="ho-page"><div class="ho-detailhead"><span class="ho-avatar" style="width:64px;height:64px;font-size:26px;background:var(--p3)">M</span><div style="display:flex;flex-direction:column;gap:4px;flex:1"><span class="ho-small ho-faint"><a href="#">People</a> / Maya</span><h1 class="ho-title1">Maya Sims</h1><div style="display:flex;gap:6px;flex-wrap:wrap"><span class="ho-chip">Child · 9</span><span class="ho-chip">No login</span><span class="ho-chip ho-chip--danger"><svg class="i i-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l9 16H3zM12 10v4M12 17v.5"/></svg>Peanut allergy</span></div></div><button type="button" class="ho-btn ho-btn--secondary"><svg class="i i-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16zM14 6l4 4"/></svg>Edit</button><button type="button" class="ho-btn ho-btn--primary"><svg class="i i-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg>Add event for Maya</button></div><nav class="ho-tabs"><a href="#" class="is-active">Overview</a><a href="#">Calendar</a><a href="#">Health</a><a href="#">School</a><a href="#">Documents</a></nav><div class="ho-bento"><section class="ho-card ho-w15"><div class="ho-card__head"><h2 class="ho-card__title">Coming up</h2><a href="#" class="ho-card__link">Calendar<svg class="i i-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a></div><div class="ho-rows"><div class="ho-row"><span class="ho-event__time">Fri 7:00 AM</span><span class="ho-event__bar" style="background:var(--p3)"></span><div class="ho-row__main"><span class="ho-row__title">Swim practice</span><span style="display:flex;gap:8px;align-items:center"><span class="ho-who" style="color:var(--p3)">Maya</span><span class="ho-row__meta">Mon, Wed, Fri</span></span></div></div><div class="ho-row"><span class="ho-event__time">Mon 7:00 AM</span><span class="ho-event__bar" style="background:var(--p3)"></span><div class="ho-row__main"><span class="ho-row__title">Swim practice</span><span style="display:flex;gap:8px;align-items:center"><span class="ho-who" style="color:var(--p3)">Maya</span></span></div></div><div class="ho-row"><span class="ho-event__time">Soon</span><span class="ho-event__bar" style="background:var(--p3)"></span><div class="ho-row__main"><span class="ho-row__title">Spring soccer sign-up closes</span><span style="display:flex;gap:8px;align-items:center"><span class="ho-who" style="color:var(--p3)">Maya</span><span class="ho-row__meta">$185 fee</span></span></div></div></div></section><section class="ho-card ho-w1"><div class="ho-card__head"><h2 class="ho-card__title">Health &amp; safety</h2></div><div class="ho-banner ho-banner--now"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4l9 16H3zM12 10v4M12 17v.5"/></svg><div style="display:flex;flex-direction:column"><span class="ho-strong">Allergic to peanuts</span><span class="ho-small">Meals checks every dinner against this.</span></div></div><div class="ho-rows"><div class="ho-row"><div class="ho-row__main"><span class="ho-row__title">Riverside Pediatrics</span><span class="ho-row__meta">Doctor · last visit Nov 10</span></div><a href="#" class="ho-small">Call</a></div></div></section></div><div class="ho-bento"><section class="ho-card ho-w1"><div class="ho-card__head"><h2 class="ho-card__title">Activities</h2></div><div class="ho-rows"><div class="ho-row"><div class="ho-row__main"><span class="ho-row__title">Swim team</span><span class="ho-row__meta">Mon, Wed, Fri · 7:00 AM</span></div><span class="ho-chip ho-chip--ok">Active</span></div><div class="ho-row"><div class="ho-row__main"><span class="ho-row__title">Spring soccer</span><span class="ho-row__meta">Registration open · $185</span></div><span class="ho-chip ho-chip--now">Sign up</span></div></div></section><section class="ho-card ho-w1"><div class="ho-card__head"><h2 class="ho-card__title">Her lists</h2><a href="#" class="ho-card__link">Lists<svg class="i i-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 6l6 6-6 6"/></svg></a></div><div class="ho-rows"><label class="ho-check"><span class="ho-check__box"></span><span class="ho-row__main"><span class="ho-row__title">Swim goggles</span><span class="ho-row__meta">On Groceries</span></span><span class="ho-qty">1 pair</span></label><label class="ho-check"><span class="ho-check__box"></span><span class="ho-row__main"><span class="ho-row__title">Soccer cleats, size 3</span><span class="ho-row__meta">Store list</span></span><span class="ho-qty">1</span></label></div></section></div></div></main></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"theme": {"editor": "enum", "options": ["harbor", "sandbar", "evergreen", "indigo", "plum", "night"], "default": "harbor", "section": "Theme"}, "$preview": {"width": 1440, "height": 900}}'>
+class Component extends DCLogic {
+renderVals() {
+return { theme: this.props.theme ?? 'harbor' };
+}
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+<!-- @dsCard group="Actions" height=88 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>IconButton — preview</title></head>
+<body>
+<div id="root" class="ho ho-preview"></div>
+<script>
+  var H = window.HomeOS, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment,null,h(H.IconButton,{icon:'bell',label:'Notifications',dot:true}),h(H.IconButton,{icon:'search',label:'Search'}),h(H.IconButton,{icon:'dots',label:'More'}),h(H.IconButton,{icon:'left',label:'Back',size:'lg'})));
+</script>
+</body>
+</html>

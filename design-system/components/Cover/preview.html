@@ -1,0 +1,55 @@
+<!-- @dsCard height=288 -->
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Home OS</title>
+<style>
+  html, body { margin:0; height:100%; }
+  body { background:var(--bg); color:var(--ink); font-family:var(--font-ui); overflow:hidden; }
+  .cover { position:relative; height:288px; overflow:hidden; }
+  .art { position:absolute; top:0; left:480px; width:480px; height:288px; overflow:hidden; }
+  .art svg { display:block; width:480px; height:288px; }
+  .brand { fill:var(--brand); }
+  .now { fill:var(--now); }
+  .tint { fill:var(--hero-muted); }
+  .deep { fill:var(--ink); }
+  .blk { rx:var(--radius-md); }
+  .tile { rx:var(--radius-sm); }
+  .tile.on { fill:var(--brand); }
+  .tile.cut { fill:var(--hero-muted); }
+  .words { position:absolute; left:var(--space-6); bottom:var(--space-6); max-width:440px; }
+  .name { margin:0; font-family:var(--font-head); font-size:100px; line-height:.92; font-weight:600; letter-spacing:-.02em; color:var(--ink); }
+  .tag { margin:var(--space-2) 0 0 4px; font-size:14px; line-height:20px; color:var(--ink-2); }
+</style>
+</head>
+<body>
+<div class="cover">
+<div class="art" aria-hidden="true">
+<svg viewBox="0 0 480 288" width="480" height="288">
+<!--
+  blocks      brand 168×264 slab bled off the top (the identity colour, largest) · now 120×72 up top, like the roof (it only ever means "now", kept small) · ink 168×72 bleeding off the right · hero-muted 252×132 tint holding the tiles — ≈38% of 960×288
+  arrangement a bento: one tall slab with compartments beside it, gutters space-3, bottoms on one line space-6 above the edge
+  pattern     tiles cut by the radius tokens, some merged two-wide, from "Compartments, not clutter": brand tiles in the tint, two hero-muted tiles cut into the slab
+  scales      gutters space-3 (12); tile 40 = space-8 + space-2 at a 52 pitch; corners radius-md (blocks), radius-sm (tiles)
+-->
+<rect class="brand blk" x="24" y="-24" width="168" height="264" rx="16"/>
+<rect class="now blk" x="204" y="24" width="120" height="72" rx="16"/>
+<rect class="deep blk" x="336" y="24" width="168" height="72" rx="16"/>
+<rect class="tint blk" x="204" y="108" width="252" height="132" rx="16"/>
+<rect class="tile on" x="220" y="124" width="40" height="40" rx="10"/>
+<rect class="tile on" x="272" y="124" width="92" height="40" rx="10"/>
+<rect class="tile on" x="376" y="124" width="40" height="40" rx="10"/>
+<rect class="tile on" x="220" y="176" width="92" height="40" rx="10"/>
+<rect class="tile on" x="324" y="176" width="40" height="40" rx="10"/>
+<rect class="tile cut" x="48" y="176" width="40" height="40" rx="10"/>
+<rect class="tile cut" x="100" y="176" width="40" height="40" rx="10"/>
+</svg>
+</div>
+<div class="words">
+<h1 class="name">Home OS</h1>
+<p class="tag">Everything the household runs on, in one calm place.</p>
+</div>
+</div>
+</body>
+</html>

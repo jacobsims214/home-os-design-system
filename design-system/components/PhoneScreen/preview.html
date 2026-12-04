@@ -1,0 +1,12 @@
+<!-- @dsCard group="Layouts" height=700 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>PhoneScreen — preview</title></head>
+<body>
+<div id="root" class="ho ho-preview"></div>
+<script>
+  var H = window.HomeOS, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div',{style:{border:'1px solid var(--line)',borderRadius:'24px',overflow:'hidden'}},h(H.PhoneScreen,{active:'today',height:660,header:h('header',{className:'ho-phone__head'},h(H.Logo,{size:28,wordmark:true}),h(H.Avatar,{name:'Jacob',size:'lg'}))},h(H.Card,{tone:'hero'},h(H.Kicker,null,'Up next · in 36 min'),h('span',{className:'ho-title2'},'Noah’s soccer practice')),h(H.Card,{title:'Needs you',count:2,tone:'now'},h(H.RowList,null,h(H.TodoRow,{title:'Pay Orchard Plumbing',meta:'19 days late',action:'Pay'}))),h(H.Card,{title:'Today',action:'Calendar'},h(H.RowList,null,h(H.EventRow,{time:'6:00 PM',title:'Conferences',who:'Amber'}))))));
+</script>
+</body>
+</html>

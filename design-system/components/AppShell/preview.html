@@ -1,0 +1,12 @@
+<!-- @dsCard group="Layouts" height=520 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>AppShell — preview</title></head>
+<body>
+<div id="root" class="ho ho-preview ho-preview--col"></div>
+<script>
+  var H = window.HomeOS, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div',{style:{width:'100%',height:'500px',overflow:'hidden',borderRadius:'16px',border:'1px solid var(--line)'}},h(H.AppShell,{active:'today',counts:{lists:31,money:3}},h(H.PageHeader,{eyebrow:'Thursday, December 3',title:'Good afternoon, Jacob'}),h(H.Bento,null,h(H.Card,{tone:'hero',className:'ho-w2'},h(H.Kicker,null,'Up next · in 36 min'),h('span',{className:'ho-title2'},'Noah’s soccer practice')),h(H.Card,{title:'Needs you',count:3,tone:'now',className:'ho-w1'},h('span',{className:'ho-small'},'3 things are yours'))))));
+</script>
+</body>
+</html>

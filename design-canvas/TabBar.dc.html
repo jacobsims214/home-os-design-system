@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Phone tab bar</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./homeos.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600&amp;family=Inter:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@500&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div class="ho" data-theme="{{theme}}" style="">
+<nav class="ho-tabbar" aria-label="Main"><sc-for list="{{tabs}}" as="t" hint-placeholder-count="5"><a href="#" class="{{t.cls}}"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="{{t.d}}"/></svg></span>{{t.l}}</a></sc-for></nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"theme": {"editor": "enum", "options": ["harbor", "sandbar", "evergreen", "indigo", "plum", "night"], "default": "harbor", "section": "Theme"}, "active": {"editor": "enum", "options": ["today", "calendar", "meals", "lists", "more"], "default": "today"}, "$preview": {"width": 390, "height": 84}}'>
+class Component extends DCLogic {
+renderVals() {
+const a = this.props.active ?? 'today';
+return { theme: this.props.theme ?? 'harbor', tabs: [{"k": "today", "l": "Today", "d": "M8 12a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4"}, {"k": "calendar", "l": "Calendar", "d": "M5.5 5h13A2.5 2.5 0 0 1 21 7.5v11a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 18.5v-11A2.5 2.5 0 0 1 5.5 5zM3 10h18M8 3v4M16 3v4"}, {"k": "meals", "l": "Meals", "d": "M7 3v8a2 2 0 0 0 4 0V3M9 13v8M17 21V3c-2 1.5-3 4-3 7h3"}, {"k": "lists", "l": "Lists", "d": "M10 6h10M10 12h10M10 18h10M4 6l1.2 1.2L7.5 5M4 12l1.2 1.2L7.5 11M4 18l1.2 1.2L7.5 17"}, {"k": "more", "l": "More", "d": "M4 7h16M4 12h16M4 17h16"}].map((t) => ({ ...t, cls: 'ho-tab' + (t.k === a ? ' is-active' : '') })) };
+}
+}
+</script>
+</body>
+</html>

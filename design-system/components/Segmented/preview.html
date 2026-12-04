@@ -1,0 +1,12 @@
+<!-- @dsCard group="Forms" height=72 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Segmented — preview</title></head>
+<body>
+<div id="root" class="ho ho-preview"></div>
+<script>
+  var H = window.HomeOS, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment,null,h(H.Segmented,{options:['Agenda','Day','Week','Month'],value:'Week',label:'Calendar view'}),h(H.Segmented,{options:['Light','Dark','System'],value:'System',label:'Appearance'})));
+</script>
+</body>
+</html>

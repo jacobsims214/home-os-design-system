@@ -1,0 +1,12 @@
+<!-- @dsCard group="Feedback" height=170 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Banner — preview</title></head>
+<body>
+<div id="root" class="ho ho-preview ho-preview--col"></div>
+<script>
+  var H = window.HomeOS, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment,null,h(H.Banner,{tone:'now',title:'3 bills are past due',action:h(H.Button,{variant:'now',size:'sm'},'Review')},'$742 total. Oldest is Orchard Plumbing, 19 days late.'),h(H.Banner,{icon:'chat'},'Amber’s assistant added “Spring soccer registration closes” to the calendar.')));
+</script>
+</body>
+</html>

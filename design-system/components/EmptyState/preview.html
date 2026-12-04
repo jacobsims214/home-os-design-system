@@ -1,0 +1,12 @@
+<!-- @dsCard group="Feedback" height=200 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>EmptyState — preview</title></head>
+<body>
+<div id="root" class="ho ho-preview"></div>
+<script>
+  var H = window.HomeOS, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(H.Card,{style:{width:'360px'}},h(H.EmptyState,{icon:'meal',title:'No dinner planned',action:h(H.Button,{size:'sm',icon:'plus'},'Plan dinner')},'Pick a family favourite and what’s missing goes to Groceries.')));
+</script>
+</body>
+</html>

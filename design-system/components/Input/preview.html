@@ -1,0 +1,12 @@
+<!-- @dsCard group="Forms" height=72 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Input — preview</title></head>
+<body>
+<div id="root" class="ho ho-preview"></div>
+<script>
+  var H = window.HomeOS, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div',{style:{width:'320px'}},h(H.Input,{defaultValue:'Sims family','aria-label':'Family name'})));
+</script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+<!-- @dsCard group="Lists" height=150 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>BillRow — preview</title></head>
+<body>
+<div id="root" class="ho ho-preview ho-preview--col"></div>
+<script>
+  var H = window.HomeOS, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(H.RowList,null,h(H.BillRow,{month:'NOV',day:'14',title:'Orchard Plumbing invoice 1042',meta:'Home repair · autopay off',amount:'$285.00',status:'19 days late',late:true}),h(H.BillRow,{month:'SAT',day:'5',title:'Streamly subscription',meta:'Autopay on',amount:'$17.99',status:'Autopay',tone:'ok'})));
+</script>
+</body>
+</html>

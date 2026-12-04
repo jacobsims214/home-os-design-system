@@ -1,0 +1,12 @@
+<!-- @dsCard group="Brand" height=120 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Logo — preview</title></head>
+<body>
+<div id="root" class="ho ho-preview"></div>
+<script>
+  var H = window.HomeOS, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment,null,h(H.Logo,{size:56}),h(H.Logo,{size:32,wordmark:true}),h('div',{className:'ho-card ho-card--hero',style:{flexDirection:'row',alignItems:'center'}},h(H.Logo,{size:32,wordmark:true,onHero:true})),h(H.Logo,{size:20}),h(H.Logo,{size:16})));
+</script>
+</body>
+</html>

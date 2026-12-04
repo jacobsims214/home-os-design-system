@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en" data-theme="harbor">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Home OS · Today (example)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap">
+<link rel="stylesheet" href="../design-system/tokens.css">
+<link rel="stylesheet" href="../design-system/components/bundle.css">
+<script src="https://cdn.jsdelivr.net/npm/react@18.3.1/umd/react.production.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/react-dom@18.3.1/umd/react-dom.production.min.js"></script>
+<script src="../design-system/components/bundle.js"></script>
+</head>
+<body>
+<div id="root"></div>
+<script>
+  // A Today page built only from the kit: AppShell + Bento (the dashboard layout).
+  // Switch theme: document.documentElement.dataset.theme = 'night' (or sandbar, evergreen, indigo, plum).
+  var H = window.HomeOS, h = React.createElement;
+  var hero = h(H.Card, { tone: 'hero', className: 'ho-w2' },
+    h(H.Kicker, null, 'Up next · in 36 min'),
+    h('h2', { className: 'ho-title1' }, 'Noah’s soccer practice'),
+    h('span', { className: 'ho-muted' }, '5:30 PM · then parent-teacher conferences at 6:00'),
+    h(H.StatGroup, null, h(H.Stat, { value: '2', label: 'events today' }), h(H.Stat, { value: '3', label: 'bills past due' }), h(H.Stat, { value: '31', label: 'on Groceries' })));
+  var needs = h(H.Card, { title: 'Needs you', count: 3, tone: 'now', action: 'Lists', className: 'ho-w1' },
+    h(H.RowList, null,
+      h(H.TodoRow, { title: 'Pay Orchard Plumbing', meta: '$285.00 · 19 days late', action: 'Mark paid' }),
+      h(H.TodoRow, { title: 'Change HVAC filter', meta: 'Upkeep · 3 days late', action: 'Done' }),
+      h(H.TodoRow, { title: 'Maya’s spring soccer sign-up', meta: 'Closes soon · $185 fee', action: 'Open' })));
+  var today = h(H.Card, { title: 'Today', count: 2, action: 'Calendar', className: 'ho-w15' },
+    h(H.RowList, null, h(H.EventRow, { time: '5:30 PM', title: 'Soccer practice', who: 'Noah', countdown: 'in 36 min' })),
+    h(H.NowLine, { time: '4:54' }),
+    h(H.RowList, null, h(H.EventRow, { time: '6:00 PM', title: 'Parent-teacher conferences', who: 'Amber', meta: 'with Jacob' })));
+  var bills = h(H.Card, { title: 'Bills & upkeep', count: 'next 2 weeks', action: 'Money', className: 'ho-w1' },
+    h(H.RowList, null,
+      h(H.BillRow, { month: 'NOV', day: '14', title: 'Orchard Plumbing invoice 1042', meta: 'Home repair', amount: '$285.00', status: '19 days late', late: true }),
+      h(H.BillRow, { month: 'SAT', day: '5', title: 'Streamly subscription', meta: 'Autopay on', amount: '$17.99', status: 'Autopay', tone: 'ok' })));
+  ReactDOM.createRoot(document.getElementById('root')).render(
+    h(H.AppShell, { active: 'today', counts: { lists: 31, money: 3 } },
+      h(H.PageHeader, { eyebrow: 'Thursday, December 3', title: 'Good afternoon, Jacob', unread: true }),
+      h(H.Bento, { stretch: true }, hero, needs),
+      h(H.Bento, null, today, bills)));
+</script>
+</body>
+</html>

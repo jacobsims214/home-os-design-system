@@ -1,0 +1,42 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Sidebar</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./homeos.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600&amp;family=Inter:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@500&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div class="ho" data-theme="{{theme}}" style="height:100%;min-height:900px;display:flex;flex-direction:column">
+<nav class="ho-nav" style="flex:1" aria-label="Main">
+<div class="ho-nav__brand"><svg class="ho-mark" width="26" height="26" viewBox="0 0 48 48" aria-hidden="true"><path class="r" d="M24 6L41 18H7z" stroke-width="3" stroke-linejoin="round"/><rect class="c" x="6" y="22" width="17" height="21" rx="3.5"/><rect class="c" x="26" y="22" width="16" height="9" rx="3.5"/><rect class="c" x="26" y="34" width="16" height="9" rx="3.5"/></svg>Home OS</div>
+<button type="button" class="ho-household"><span class="ho-avatar" style="background:var(--brand);border-radius:9px;color:var(--brand-ink)">S</span><span style="display:flex;flex-direction:column;line-height:18px"><span class="ho-strong" style="font-size:14px">Sims family</span><span class="ho-small ho-faint">5 people · 1 home</span></span><svg class="i i-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button>
+<div class="ho-search"><svg class="i i-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 11a6.5 6.5 0 1 0 13.0 0a6.5 6.5 0 1 0 -13.0 0M20 20l-4.3-4.3"/></svg>Search everything<span class="ho-kbd">/</span></div>
+<sc-for list="{{main}}" as="it" hint-placeholder-count="4"><a href="#" class="{{it.cls}}"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="{{it.d}}"/></svg>{{it.l}}<em>{{it.n}}</em></a></sc-for>
+<span class="ho-nav__group">Household</span>
+<sc-for list="{{house}}" as="it" hint-placeholder-count="5"><a href="#" class="{{it.cls}}"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="{{it.d}}"/></svg>{{it.l}}<em>{{it.n}}</em></a></sc-for>
+<div style="margin-top:auto;padding-top:24px;display:flex;flex-direction:column;gap:2px">
+<a href="#" class="ho-nav__item"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M9 12a3 3 0 1 0 6 0a3 3 0 1 0 -6 0M12 2v3M12 19v3M2 12h3M19 12h3M4.9 4.9L7 7M17 17l2.1 2.1M4.9 19.1L7 17M17 7l2.1-2.1"/></svg>Settings</a>
+<div style="display:flex;align-items:center;gap:10px;padding:10px 12px"><span class="ho-avatar" style="background:var(--p1)">J</span><span style="display:flex;flex-direction:column;line-height:18px"><span class="ho-strong" style="font-size:13px">Jacob</span><span class="ho-small ho-faint">Owner</span></span></div>
+</div>
+</nav>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"theme": {"editor": "enum", "options": ["harbor", "sandbar", "evergreen", "indigo", "plum", "night"], "default": "harbor", "section": "Theme"}, "active": {"editor": "enum", "options": ["today", "calendar", "meals", "lists", "documents", "people", "house", "money", "guides"], "default": "today"}, "$preview": {"width": 236, "height": 900}}'>
+class Component extends DCLogic {
+renderVals() {
+const a = this.props.active ?? 'today';
+const mk = (xs) => xs.map((x) => ({ ...x, cls: 'ho-nav__item' + (x.k === a ? ' is-active' : '') }));
+return { theme: this.props.theme ?? 'harbor', main: mk([{"k": "today", "l": "Today", "d": "M8 12a4 4 0 1 0 8 0a4 4 0 1 0 -8 0M12 2v2M12 20v2M4.9 4.9l1.4 1.4M17.7 17.7l1.4 1.4M2 12h2M20 12h2M4.9 19.1l1.4-1.4M17.7 6.3l1.4-1.4", "n": ""}, {"k": "calendar", "l": "Calendar", "d": "M5.5 5h13A2.5 2.5 0 0 1 21 7.5v11a2.5 2.5 0 0 1-2.5 2.5h-13A2.5 2.5 0 0 1 3 18.5v-11A2.5 2.5 0 0 1 5.5 5zM3 10h18M8 3v4M16 3v4", "n": ""}, {"k": "meals", "l": "Meals", "d": "M7 3v8a2 2 0 0 0 4 0V3M9 13v8M17 21V3c-2 1.5-3 4-3 7h3", "n": ""}, {"k": "lists", "l": "Lists", "d": "M10 6h10M10 12h10M10 18h10M4 6l1.2 1.2L7.5 5M4 12l1.2 1.2L7.5 11M4 18l1.2 1.2L7.5 17", "n": "31"}]), house: mk([{"k": "documents", "l": "Documents", "d": "M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8zM14 3v5h5", "n": ""}, {"k": "people", "l": "People", "d": "M5.5 8a3.5 3.5 0 1 0 7.0 0a3.5 3.5 0 1 0 -7.0 0M3 20a6 6 0 0 1 12 0M14.5 9a2.5 2.5 0 1 0 5.0 0a2.5 2.5 0 1 0 -5.0 0M16 14.2A5 5 0 0 1 21 19", "n": ""}, {"k": "house", "l": "House", "d": "M4 11l8-7 8 7v9a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1zM10 21v-6h4v6", "n": ""}, {"k": "money", "l": "Money", "d": "M6 6h12a3 3 0 0 1 3 3v8a3 3 0 0 1-3 3H6a3 3 0 0 1-3-3V9a3 3 0 0 1 3-3zM3 10h18M16 15h2", "n": "3"}, {"k": "guides", "l": "Guides", "d": "M5 4.5A1.5 1.5 0 0 1 6.5 3H19v15H6.5A1.5 1.5 0 0 0 5 19.5zM5 19.5A1.5 1.5 0 0 0 6.5 21H19v-3", "n": ""}]) };
+}
+}
+</script>
+</body>
+</html>

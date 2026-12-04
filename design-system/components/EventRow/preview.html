@@ -1,0 +1,12 @@
+<!-- @dsCard group="Lists" height=150 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>EventRow — preview</title></head>
+<body>
+<div id="root" class="ho ho-preview ho-preview--col"></div>
+<script>
+  var H = window.HomeOS, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(H.RowList,null,h(H.EventRow,{time:'5:30 PM',title:'Soccer practice',who:'Noah',countdown:'in 36 min'}),h(H.EventRow,{time:'6:00 PM',title:'Parent-teacher conferences',who:'Amber',meta:'with Jacob'}),h(H.EventRow,{time:'All day',title:'Field trip',who:'Noah',meta:'$45 fee'})));
+</script>
+</body>
+</html>

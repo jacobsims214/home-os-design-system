@@ -1,0 +1,12 @@
+<!-- @dsCard group="Actions" height=120 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Button — preview</title></head>
+<body>
+<div id="root" class="ho ho-preview"></div>
+<script>
+  var H = window.HomeOS, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment,null,h(H.Button,{variant:'primary',icon:'plus'},'Add event'),h(H.Button,{icon:'meal'},'Plan dinner'),h(H.Button,{variant:'ghost'},'See all'),h(H.Button,{variant:'now',icon:'check'},'Mark paid'),h(H.Button,{variant:'danger'},'Delete'),h(H.Button,{variant:'primary',size:'sm'},'Small'),h(H.Button,{variant:'primary',size:'lg'},'Large')));
+</script>
+</body>
+</html>

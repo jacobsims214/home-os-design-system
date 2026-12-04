@@ -1,0 +1,12 @@
+<!-- @dsCard group="Calendar" height=280 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>MiniMonth — preview</title></head>
+<body>
+<div id="root" class="ho ho-preview"></div>
+<script>
+  var H = window.HomeOS, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div',{style:{width:'260px'}},h(H.MiniMonth,{today:3,startOffset:1,days:31,label:'December 2026'})));
+</script>
+</body>
+</html>

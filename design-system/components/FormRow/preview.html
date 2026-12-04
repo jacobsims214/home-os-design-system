@@ -1,0 +1,12 @@
+<!-- @dsCard group="Layouts" height=240 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>FormRow — preview</title></head>
+<body>
+<div id="root" class="ho ho-preview ho-preview--col"></div>
+<script>
+  var H = window.HomeOS, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(H.Card,{style:{width:'100%',paddingTop:'4px',paddingBottom:'4px',gap:0}},h(H.FormRow,{label:'Family name',help:'The name everyone sees.'},h(H.Input,{defaultValue:'Sims family','aria-label':'Family name'})),h(H.FormRow,{label:'Appearance',help:'Saved on this device.'},h(H.Segmented,{options:['Light','Dark','System'],value:'System'}))));
+</script>
+</body>
+</html>

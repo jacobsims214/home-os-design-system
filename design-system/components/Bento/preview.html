@@ -1,0 +1,12 @@
+<!-- @dsCard group="Layouts" height=360 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Bento — preview</title></head>
+<body>
+<div id="root" class="ho ho-preview ho-preview--col"></div>
+<script>
+  var H = window.HomeOS, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div',{style:{width:'100%'}},h(H.Bento,{stretch:true},h(H.Card,{tone:'hero',className:'ho-w2'},h(H.Kicker,null,'Up next'),h('span',{className:'ho-title2'},'Soccer practice'),h(H.StatGroup,null,h(H.Stat,{value:'3',label:'past due'}),h(H.Stat,{value:'31',label:'groceries'}))),h(H.Card,{title:'Needs you',count:2,tone:'now',className:'ho-w1'},h('span',{className:'ho-small'},'Pay Orchard Plumbing'))),h('div',{style:{height:'12px'}}),h(H.Bento,null,h(H.Card,{title:'Today',className:'ho-w15'},h('span',{className:'ho-small ho-muted'},'ho-w15')),h(H.Card,{title:'Tomorrow',className:'ho-w1'},h('span',{className:'ho-small ho-muted'},'ho-w1')),h(H.Card,{title:'Dinner',className:'ho-w1'},h('span',{className:'ho-small ho-muted'},'ho-w1')))));
+</script>
+</body>
+</html>

@@ -1,0 +1,12 @@
+<!-- @dsCard group="Forms" height=120 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Field — preview</title></head>
+<body>
+<div id="root" class="ho ho-preview"></div>
+<script>
+  var H = window.HomeOS, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment,null,h(H.Field,{label:'Event name'},h(H.Input,{defaultValue:'Noah: soccer practice'})),h(H.Field,{label:'Amount',hint:'Repeats monthly on the 12th'},h(H.Input,{defaultValue:'$140.00'}))));
+</script>
+</body>
+</html>

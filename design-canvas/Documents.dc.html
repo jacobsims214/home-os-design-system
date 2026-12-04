@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Documents · collection layout</title>
+<script src="./support.js"></script>
+<link rel="stylesheet" href="./homeos.css">
+</head>
+<body>
+<x-dc>
+<helmet>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;500;600&amp;family=Inter:wght@400;500;600;700&amp;family=IBM+Plex+Mono:wght@500&amp;display=swap">
+<style>
+body{margin:0}
+</style>
+</helmet>
+<div class="ho" data-theme="{{theme}}" style="min-height:100%">
+<div class="ho-shell"><div class="ho-shell__nav"><dc-import name="Sidebar" active="documents" theme="{{theme}}" hint-size="236px,900px"></dc-import></div><main class="ho-shell__main"><div class="ho-page"><header class="ho-pagehead"><div class="ho-pagehead__titles"><span class="ho-small ho-faint">Household · 4 files</span><h1 class="ho-title1">Documents</h1></div><div class="ho-pagehead__actions"><button type="button" class="ho-btn ho-btn--primary"><svg class="i i-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M5 20h14"/></svg>Upload</button><button type="button" class="ho-iconbtn" aria-label="Notifications"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M6 16v-5a6 6 0 0 1 12 0v5l2 2H4zM10 21h4"/></svg><span class="ho-dot"></span></button></div></header><div class="ho-toolbar"><label class="ho-inputrow" style="flex:1 1 360px"><svg class="i i-sm" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 11a6.5 6.5 0 1 0 13.0 0a6.5 6.5 0 1 0 -13.0 0M20 20l-4.3-4.3"/></svg><input value="Try “car insurance” or “crown balance”"></label><div class="ho-seg" role="tablist"><button type="button" class="is-active">All 4</button><button type="button">Receipts</button><button type="button">Medical</button><button type="button">Vehicles</button><button type="button">Other</button></div></div><div class="ho-collection"><article class="ho-card" style="gap:10px"><div style="display:flex;justify-content:space-between;align-items:flex-start"><span class="ho-tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 16V11l2-5h10l2 5v5M3 16h18v3H3zM7 16v3M17 16v3"/></svg></span><span class="ho-chip ho-chip--brand">Vehicle</span></div><span class="ho-title3" style="font-size:15px;line-height:22px">N752LA spec sheet</span><span class="ho-small ho-faint">PDF · 1.8 MB · Nov 20 · Jacob</span></article><article class="ho-card" style="gap:10px"><div style="display:flex;justify-content:space-between;align-items:flex-start"><span class="ho-tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8zM14 3v5h5M9 13h6M9 17h4"/></svg></span><span class="ho-chip">Receipt</span></div><span class="ho-title3" style="font-size:15px;line-height:22px">Home Depot #4417, Ring doorbell</span><span class="ho-small ho-faint">Text · Nov 17 · Jacob</span></article><article class="ho-card" style="gap:10px"><div style="display:flex;justify-content:space-between;align-items:flex-start"><span class="ho-tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8zM14 3v5h5"/></svg></span><span class="ho-chip ho-chip--danger">Medical</span></div><span class="ho-title3" style="font-size:15px;line-height:22px">Riverside Pediatrics statement, Maya</span><span class="ho-small ho-faint">Text · Nov 10 · Amber</span></article><article class="ho-card" style="gap:10px"><div style="display:flex;justify-content:space-between;align-items:flex-start"><span class="ho-tile"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8zM14 3v5h5M9 13h6M9 17h4"/></svg></span><span class="ho-chip">Other</span></div><span class="ho-title3" style="font-size:15px;line-height:22px">Home Depot receipt, HVAC filters</span><span class="ho-small ho-faint">Text · Nov 14 · Jacob</span></article><button type="button" class="ho-card ho-slot" style="min-height:150px;border-style:dashed"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 16V4M7 9l5-5 5 5M5 20h14"/></svg>Scan or upload</button></div><div class="ho-banner"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M4.5 11a6.5 6.5 0 1 0 13.0 0a6.5 6.5 0 1 0 -13.0 0M20 20l-4.3-4.3"/></svg><span class="ho-small" style="flex:1">Search reads what’s <b>inside</b> every document, not just the names. Phone photos and PDFs up to 25 MB.</span></div></div></main></div>
+</div>
+</x-dc>
+<script type="text/x-dc" data-dc-script data-props='{"theme": {"editor": "enum", "options": ["harbor", "sandbar", "evergreen", "indigo", "plum", "night"], "default": "harbor", "section": "Theme"}, "$preview": {"width": 1440, "height": 880}}'>
+class Component extends DCLogic {
+renderVals() {
+return { theme: this.props.theme ?? 'harbor' };
+}
+}
+</script>
+</body>
+</html>

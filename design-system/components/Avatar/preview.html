@@ -1,0 +1,12 @@
+<!-- @dsCard group="Status" height=96 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>Avatar — preview</title></head>
+<body>
+<div id="root" class="ho ho-preview"></div>
+<script>
+  var H = window.HomeOS, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment,null,['Jacob','Amber','Maya','Noah','Lily'].map(function(n){return h('span',{key:n,style:{display:'inline-flex',alignItems:'center',gap:'8px'}},h(H.Avatar,{name:n,size:'lg'}),h('span',{className:'ho-strong'},n))}),h(H.Avatar,{name:'Maya',size:'sm'})));
+</script>
+</body>
+</html>

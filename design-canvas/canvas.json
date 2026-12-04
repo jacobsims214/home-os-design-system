@@ -1,0 +1,175 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-03T21:58:00Z"
+ },
+ "title": "Home OS \u2014 Design System",
+ "launch": {
+  "view": "canvas"
+ },
+ "pages": [],
+ "boards": {
+  "Themes.dc.html": {
+   "x": 0,
+   "y": 0,
+   "w": 2240,
+   "h": 1060,
+   "title": "Colour themes"
+  },
+  "Main.dc.html": {
+   "x": 2320,
+   "y": 0,
+   "w": 1440,
+   "h": 960,
+   "title": "Brand"
+  },
+  "Foundations.dc.html": {
+   "x": 0,
+   "y": 1560,
+   "w": 1440,
+   "h": 1460,
+   "title": "Foundations"
+  },
+  "Components.dc.html": {
+   "x": 1520,
+   "y": 1560,
+   "w": 1440,
+   "h": 3300,
+   "title": "Components"
+  },
+  "Layouts.dc.html": {
+   "x": 3040,
+   "y": 1560,
+   "w": 1440,
+   "h": 2240,
+   "title": "Page layouts"
+  },
+  "Sidebar.dc.html": {
+   "x": 4560,
+   "y": 1560,
+   "w": 236,
+   "h": 900,
+   "title": "Sidebar \u00b7 shared component"
+  },
+  "TabBar.dc.html": {
+   "x": 4876,
+   "y": 1560,
+   "w": 390,
+   "h": 84,
+   "title": "Tab bar \u00b7 shared component"
+  },
+  "Today.dc.html": {
+   "x": 0,
+   "y": 5280,
+   "w": 1440,
+   "h": 1760,
+   "title": "Today \u00b7 dashboard",
+   "expand": "fill"
+  },
+  "Calendar.dc.html": {
+   "x": 1520,
+   "y": 5280,
+   "w": 1440,
+   "h": 1240,
+   "title": "Calendar \u00b7 split",
+   "expand": "fill"
+  },
+  "Money.dc.html": {
+   "x": 3040,
+   "y": 5280,
+   "w": 1440,
+   "h": 1100,
+   "title": "Money \u00b7 dashboard",
+   "expand": "fill"
+  },
+  "TodayPhone.dc.html": {
+   "x": 4560,
+   "y": 5280,
+   "w": 390,
+   "h": 1640,
+   "title": "Today \u00b7 phone stack"
+  },
+  "Groceries.dc.html": {
+   "x": 5030,
+   "y": 5280,
+   "w": 390,
+   "h": 1680,
+   "title": "Groceries \u00b7 phone stack"
+  },
+  "Meals.dc.html": {
+   "x": 0,
+   "y": 7160,
+   "w": 1440,
+   "h": 1060,
+   "title": "Meals \u00b7 split",
+   "expand": "fill"
+  },
+  "Documents.dc.html": {
+   "x": 1520,
+   "y": 7160,
+   "w": 1440,
+   "h": 880,
+   "title": "Documents \u00b7 collection",
+   "expand": "fill"
+  },
+  "Person.dc.html": {
+   "x": 3040,
+   "y": 7160,
+   "w": 1440,
+   "h": 900,
+   "title": "Maya \u00b7 detail",
+   "expand": "fill"
+  },
+  "Settings.dc.html": {
+   "x": 4560,
+   "y": 7160,
+   "w": 1440,
+   "h": 900,
+   "title": "Settings \u00b7 form",
+   "expand": "fill"
+  }
+ },
+ "order": [
+  "Themes.dc.html",
+  "Main.dc.html",
+  "Foundations.dc.html",
+  "Components.dc.html",
+  "Layouts.dc.html",
+  "Sidebar.dc.html",
+  "TabBar.dc.html",
+  "Today.dc.html",
+  "Calendar.dc.html",
+  "Money.dc.html",
+  "TodayPhone.dc.html",
+  "Groceries.dc.html",
+  "Meals.dc.html",
+  "Documents.dc.html",
+  "Person.dc.html",
+  "Settings.dc.html"
+ ],
+ "notes": {
+  "t1": {
+   "x": 0,
+   "y": -300,
+   "text": "Home OS design system \u00b7 v1 \u00b7 pick a theme",
+   "kind": "title1",
+   "maxW": 3760
+  },
+  "t2": {
+   "x": 0,
+   "y": 1260,
+   "text": "Foundations, components & layouts",
+   "kind": "title1",
+   "maxW": 5266
+  },
+  "t3": {
+   "x": 0,
+   "y": 4980,
+   "text": "Pages, built only from the kit",
+   "kind": "title1",
+   "maxW": 6000
+  }
+ },
+ "designSystems": []
+}

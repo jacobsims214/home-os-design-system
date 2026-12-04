@@ -1,0 +1,12 @@
+<!-- @dsCard group="Data" height=72 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>DateBlock — preview</title></head>
+<body>
+<div id="root" class="ho ho-preview"></div>
+<script>
+  var H = window.HomeOS, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h(React.Fragment,null,h(H.DateBlock,{month:'SAT',day:'5'}),h(H.DateBlock,{month:'NOV',day:'14',late:true})));
+</script>
+</body>
+</html>

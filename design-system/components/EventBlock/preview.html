@@ -1,0 +1,12 @@
+<!-- @dsCard group="Calendar" height=200 -->
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8"><title>EventBlock — preview</title></head>
+<body>
+<div id="root" class="ho ho-preview"></div>
+<script>
+  var H = window.HomeOS, h = React.createElement;
+  ReactDOM.createRoot(document.getElementById('root')).render(h('div',{style:{width:'200px',display:'flex',flexDirection:'column',gap:'8px'}},h(H.EventBlock,{time:'5:30 PM',title:'Soccer practice',who:'Noah'}),h(H.EventBlock,{time:'6:00 PM',title:'Parent-teacher conferences',who:'Amber'}),h(H.EventBlock,{time:'All day',title:'Streamly · $17.99',kind:'bill'})));
+</script>
+</body>
+</html>
